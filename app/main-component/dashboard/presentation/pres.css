@@ -1,8 +1,16 @@
+@import "tailwindcss";
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: "Oswald", sans-serif;
+}
+
 .deck1 {
     height: 317px;
     text-align: center;
     border-style: solid;
-    border-color: wheat;
+    border-color: var(--foreground);
     border-width: 2px;
 }
 
@@ -11,7 +19,7 @@
     height: 150px;
     text-align: center;
     border-style: solid;
-    border-color: wheat;
+    border-color: var(--foreground);
     border-width: 2px;
 }
 
@@ -20,7 +28,7 @@
     height: 143px;
     text-align: center;
     border-style: solid;
-    border-color: wheat;
+    border-color: var(--foreground);
     border-width: 2px;
 }
 
@@ -28,6 +36,6 @@
     height: 305px;
     text-align: center;
     border-style: solid;
-    border-color: wheat;
+    border-color: var(--foreground);
     border-width: 2px;
 }
